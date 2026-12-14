@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "markmap",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "mindmap",
+    "markdown",
+    "diagrams",
+    "notes"
+  ],
+  "suggestedName": "markmap",
+  "name": {
+    "ja": "Markmap",
+    "en": "Markmap"
+  },
+  "description": {
+    "ja": "Markdown をリアルタイムでズーム・折りたたみ可能なインタラクティブ SVG マインドマップに変換できるオープンソースエディタです。テンプレートや SVG / HTML 書き出しに対応します。",
+    "en": "An open-source Markdown-to-mindmap editor powered by markmap/markmap with live split-pane editing, zoomable interactive SVG trees, branch folding, and standalone SVG/HTML export."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "deploy/takoform-edge-v1/icon.svg"
+}
